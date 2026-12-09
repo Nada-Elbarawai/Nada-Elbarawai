@@ -1,23 +1,10 @@
-<!-- ================= PROFILE HEADER ================= -->
+<div align="center">
+  <img src="./nada_github_banner.png" width="100%" alt="Nada Elbaraway - Junior Data Analyst">
+</div>
+
+<br/><!-- ================= PROFILE HEADER ================= -->
 
 <div align="center">
-
-# Nada Elbaraway
-
-### JUNIOR DATA ANALYST
-
-**Turning Data into Meaningful Insights**
-
-Data Analysis | Business Insights | Interactive Dashboards
-
-<br/>
-
-[![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/en/microsoft-365/excel)
-[![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/en-us/sql-server)
-[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-
-<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Nada-Elbarawai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nada-elbarawai)
