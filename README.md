@@ -127,19 +127,11 @@ To grow as a Data Analyst and develop strong Business Intelligence skills by com
 
 ## 📫 Connect With Me
 
-\<div align="center">
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nadalbarwai@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nada-elbarawai/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nada-Elbarawai)
 
-\<a href="mailto\:nadalbarwai@gmail.com">   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
-
-\<a href="https://www.linkedin.com/in/nada-elbarawai">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a>
-
-\<a href="[https://github.com/Nada-Elbarawai](https://github.com/Nada-Elbarawai)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a>
-
-\</div>
-
-\<br/>
-
-\<div align="center">
+✨ Let's connect and explore opportunities!
 
 **✨ Let's connect and explore opportunities to turn data into insights!**
 
