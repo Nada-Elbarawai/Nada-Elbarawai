@@ -1,27 +1,26 @@
-## Hi there 👋
-
-<!-- ================= HEADER ================= -->
+<!-- ================= PROFILE HEADER ================= -->
 
 <div align="center">
 
 # Nada Elbaraway
 
-### Junior Data Analyst
+### JUNIOR DATA ANALYST
 
 **Turning Data into Meaningful Insights**
 
 Data Analysis | Business Insights | Interactive Dashboards
 
-<br>
+<br/>
 
 [![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/en/microsoft-365/excel)
-[![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)](https://www.microsoft.com/en-us/sql-server)
-[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/en-us/sql-server)
+[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 
-<br>
+<br/>
 
-[LinkedIn](YOUR_LINKEDIN_URL) • [Email](mailto:YOUR_EMAIL)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Nada-Elbarawai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nada-elbarawai)
 
 </div>
 
@@ -31,56 +30,91 @@ Data Analysis | Business Insights | Interactive Dashboards
 
 I'm a **Junior Data Analyst** passionate about exploring data, identifying patterns, and transforming raw information into actionable insights.
 
-I work across the data analysis process, including data cleaning, exploration, analysis, and visualization. Using **Excel, SQL, and Power BI**, I analyze datasets, track KPIs, identify trends, and build interactive dashboards.
+I work across the data analysis process, including **data cleaning, exploration, analysis, and visualization**. Using Excel, SQL, and Power BI, I analyze datasets, track KPIs, identify trends, and build interactive dashboards.
 
-I'm also developing my **Python** skills to expand my analytical capabilities and work with data more effectively.
+I'm also developing my Python skills to expand my analytical capabilities.
 
 ---
 
 ## 🛠️ Technical Skills
 
+<div align="center">
+
 | Tool | Skills |
-|---|---|
-| **Microsoft Excel** | Data Cleaning, Power Query, Pivot Tables, Dashboards |
-| **SQL Server** | Queries, Joins, Aggregations, CTEs, CASE Statements, Window Functions |
-| **Power BI** | Power Query, Data Modeling, DAX, KPIs, Interactive Dashboards |
-| **Python** | Programming Fundamentals – Currently Learning |
+|:---:|---|
+| 📗 **Excel** | Data Cleaning · Power Query · Pivot Tables · Dashboards |
+| 🗄️ **SQL Server** | Queries · Joins · Aggregations · CTEs · Window Functions |
+| 📊 **Power BI** | Power Query · Data Modeling · DAX · KPIs · Interactive Dashboards |
+| 🐍 **Python** | Programming Fundamentals · Currently Learning |
+
+</div>
 
 ---
 
 ## 📊 Featured Projects
 
+<table>
+<tr>
+<td width="50%">
+
 ### 🎓 Nexora – Educational Platform Analytics
 
 Analyzed educational platform data to understand student performance, enrollment trends, learning activity, and revenue.
 
-**Tools:** Power BI, Power Query, DAX
+**Tools:** Power BI · Power Query · DAX
 
-[View Project](YOUR_NEXORA_REPOSITORY_URL)
+[**View Project →**](https://github.com/Nada-Elbarawai/Nexora-Educational-Platform-Project-)
 
-### 🏨 Najd Hospitality – Hotel Performance Analytics
+</td>
+<td width="50%">
 
-Explored hotel booking data to analyze booking trends, cancellations, and hotel performance.
+### 🏨 Najd Hospitality Analytics
 
-**Tools:** Power BI, Power Query, DAX
+Analyzed hotel revenue, booking channels, seasonality, and guest behavior to assess performance.
 
-[View Project](YOUR_NAJD_REPOSITORY_URL)
+**Tools:** Power BI · Power Query · DAX
 
-### 🛒 Retail Sales Analysis
+[**View Project →**](https://github.com/Nada-Elbarawai/Najd-Hospitality-Analytics)
 
-Analyzed retail sales and profitability to identify business trends, compare performance, and generate business insights.
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-**Tools:** Microsoft Excel, Pivot Tables, Power Query
+### 🎓 Delta Tech Institute Analytics
 
-[View Project](YOUR_RETAIL_REPOSITORY_URL)
+Explored student, academic, and financial data to generate actionable insights and support data-driven decisions.
 
-### 🗄️ E-Commerce Customer Analytics
+**Tools:** Power BI · Power Query · DAX
 
-Used SQL Server to analyze customer behavior, repeat purchases, customer segmentation, and Customer Lifetime Value (LTV).
+[**View Project →**](https://github.com/Nada-Elbarawai/Delta-Tech-Institute-Analytics)
 
-**Tools:** SQL Server, CTEs, Window Functions, Indexing
+</td>
+<td width="50%">
 
-[View Project](YOUR_SQL_REPOSITORY_URL)
+### 🛒 Retail Sales Analysis – Superstore
+
+Analyzed sales performance, profitability, regional trends, product categories, and discount impact.
+
+**Tools:** Excel · Power Query · Pivot Tables
+
+[**View Project →**](https://github.com/Nada-Elbarawai/Retail-Sales-Analysis-Superstore)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 🗄️ E-Commerce Customer Analytics – SQL
+
+Analyzed customer retention, purchase behavior, segmentation, Customer Lifetime Value (LTV), and query performance optimization.
+
+**Tools:** SQL Server · CTEs · Window Functions · Indexing
+
+[**View Project →**](https://github.com/Nada-Elbarawai/Ecommerce-Customer-Analytics-SQL)
+
+</div>
 
 ---
 
@@ -88,8 +122,8 @@ Used SQL Server to analyze customer behavior, repeat purchases, customer segment
 
 - Improving Python skills for data analysis.
 - Strengthening SQL querying and analytical techniques.
-- Developing advanced Power BI and DAX capabilities.
-- Expanding my understanding of Business Intelligence and data-driven decision-making.
+- Developing Power BI and DAX capabilities.
+- Expanding my understanding of Business Intelligence.
 
 ---
 
@@ -99,28 +133,8 @@ To grow as a Data Analyst and develop strong Business Intelligence skills by com
 
 ---
 
-## 📫 Connect With Me
-
-- **LinkedIn:** [My LinkedIn Profile](YOUR_LINKEDIN_URL)
-- **Email:** YOUR_EMAIL
-
----
-
 <div align="center">
 
-**Turning Data into Insights, and Insights into Better Decisions.**
+### ✨ Turning Data into Insights, and Insights into Better Decisions.
 
-</div><!--
-**Nada-Elbarawai/Nada-Elbarawai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
