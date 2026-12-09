@@ -1,8 +1,10 @@
 <div align="center">
-  <img src="./Data Insights Banner.png" width="100%" alt="Nada Elbaraway - Junior Data Analyst">
+  <img src="./Nada%20Elbaraway_%20Data%20Insights%20Banner.png"
+       width="100%"
+       alt="Nada Elbaraway - Junior Data Analyst">
 </div>
 
-<br/><!-- ================= PROFILE HEADER ================= -->
+<br/>
 
 <div align="center">
 
