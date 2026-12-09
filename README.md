@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./nada_github_banner.png" width="100%" alt="Nada Elbaraway - Junior Data Analyst">
+  <img src="./nada_github_banner.png." width="100%" alt="Nada Elbaraway - Junior Data Analyst">
 </div>
 
 <br/><!-- ================= PROFILE HEADER ================= -->
