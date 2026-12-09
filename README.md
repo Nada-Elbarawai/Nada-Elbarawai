@@ -135,8 +135,6 @@ To grow as a Data Analyst and develop strong Business Intelligence skills by com
 
 **✨ Let's connect and explore opportunities to turn data into insights!**
 
-\</div>
-
 ### ✨ Turning Data into Insights, and Insights into Better Decisions.
 
 </div>
